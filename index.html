@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Départements de France</title>
 <meta name="claude:search" content="Jeu de géographie pour apprendre les 96 départements de France métropolitaine, du débutant à l'expert. Trois modes : Découvrir (cliquer sur la carte pour voir nom, numéro et préfecture), QCM à quatre choix et Écrire le nom. On peut travailler région par région ; les erreurs reviennent plus souvent. Carte bleu nuit aux frontières blanches, département en bleu lapis-lazuli, indices historiques, type flashcards et quiz de carte.">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0b1630">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Départements">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#0b1630;--deep:#071022;--panel:#10204a;--line:#fff;--lapis:#26619c;--lapis2:#3f86d4;--gold:#e8b931;--ink:#eef3ff;--mute:#9fb0d6;--ok:#3ecf8e;--ko:#ff6b6b}
@@ -259,5 +265,6 @@ Promise.resolve(DATA).then(j=>{
 }).catch(()=>{$('load').textContent='Impossible de charger la carte.'});
 }
 </script>
+<script>if('serviceWorker'in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});</script>
 </body>
 </html>
